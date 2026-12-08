@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://adapt4artists.github.io/sitemap.xml
